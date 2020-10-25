@@ -1,4 +1,4 @@
 Welcome to the Patient-Communication wiki!
 
 Topics of Interest:
-* [Tokens]
+* [Tokens](tokens)
