@@ -36,7 +36,6 @@ Tokens claims:
 * How long should tokens be good for?
 
 # References:
-* https://www.pluralsight.com/guides/token-based-authentication-with-ruby-on-rails-5-api
 * https://emediadesign.co/rails-devise-and-jwt/
 * https://medium.com/@nandhae/2019-how-i-set-up-authentication-with-jwt-in-just-a-few-lines-of-code-with-rails-5-api-devise-9db7d3cee2c0
 
