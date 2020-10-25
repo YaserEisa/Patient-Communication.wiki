@@ -5,6 +5,8 @@ Will be using JSON Web Tokens (JWT), RFC 7519 - https://jwt.io/introduction/
 
 Ruby gems work with Devise, current candidate is devise-jwt: https://github.com/waiting-for-dev/devise-jwt
 
+Implement [stateless authentication](https://medium.com/@marcus.cavalcanti/stateless-authentication-for-microservices-9914c3529663).
+
 # Introduction
 
 Token, digitally signed. Service uses it to authenticate/authorize. Note that no secret information should be in the token, since it's readable by all.
