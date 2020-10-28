@@ -30,6 +30,14 @@ Tokens claims:
 * fill out registered claims
 * figure out other claims (unique identifier and/or login, user type/permission level) 
 
+API expects:
+1. UUID
+2. User profile and/or user type
+3. Token
+
+API returns:
+1. Valid/Invalid
+2. Expiration time (?)
 
 # To Do
 * What are the claims? Probably correspond with model/database info
