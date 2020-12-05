@@ -5,4 +5,9 @@ https://cs673-patient-portal.herokuapp.com/home/api/
 >  "token" : "asdfasdasdasd"
 > }
 
+Returns valid:
+> {
+>. "valid" : true
+> }
+
 # ???
